@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Download BridgeX 0.4.0</title>
-  <meta name="description" content="Download BridgeX 0.4.0 for macOS (Apple Silicon or Intel), with install steps and SHA-256 checksums. Windows and Linux builds are on the way." />
+  <meta name="description" content="Download BridgeX 0.4.0 for macOS (Apple Silicon or Intel) or Linux (.deb), with install steps and SHA-256 checksums. A Windows build is on the way." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Download BridgeX 0.4.0" />
-  <meta property="og:description" content="BridgeX for macOS - install steps and checksums. Windows and Linux builds are coming soon." />
+  <meta property="og:description" content="BridgeX for macOS and Linux - install steps and checksums. Windows is coming soon." />
   <meta property="og:image" content="assets/img/brand/og-icon.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="assets/img/brand/icon.svg" />
@@ -64,7 +64,7 @@
       <div class="wrap">
         <span class="version-pill">BridgeX 0.4.0</span>
         <h1>Download BridgeX</h1>
-        <p>macOS builds, with install steps and checksums below. Windows and Linux are on the way.</p>
+        <p>macOS and Linux builds, with install steps and checksums below. Windows is on the way.</p>
         <p class="download-total" data-download-count="total" hidden>- downloads so far</p>
       </div>
     </div>
@@ -103,15 +103,16 @@
           </div>
           <div class="platform-card">
             <h3>Linux</h3>
-            <p class="platform-req">64-bit, AppImage</p>
-            <p class="platform-size" style="margin-bottom: 16px;">A 0.4.0 build hasn't been produced yet.</p>
-            <a class="btn btn-primary btn-block" style="margin-top: auto;" data-download="linux-x86_64" href="#">Coming soon</a>
+            <p class="platform-req">64-bit, .deb (Debian/Ubuntu)</p>
+            <p class="platform-file">BridgeX-0.4.0-linux-amd64.deb</p>
+            <p class="platform-size">101 MB <span class="platform-downloads" data-download-count="linux-amd64" hidden>· - downloads</span></p>
+            <a class="btn btn-primary btn-block" style="margin-top: 16px;" data-download="linux-amd64" href="#">Download for Linux</a>
           </div>
         </div>
 
         <p class="text-center" style="color: var(--text-muted); font-size: 14px;">
-          The <strong>macOS build is the one in daily use</strong>. Windows and Linux builds will follow,
-          cross-built on a Mac and not yet run on those systems themselves - please report anything that breaks.
+          The <strong>macOS build is the one in daily use</strong>. The Linux build is cross-built on a Mac -
+          please report anything that breaks. Windows is still on the way.
         </p>
       </div>
     </section>
@@ -131,8 +132,12 @@
             <li>Go to <strong>System Settings → Privacy &amp; Security</strong>, scroll to <strong>Security</strong>, and click <strong>Open Anyway</strong> next to BridgeX. You only do this once.</li>
           </ol>
 
-          <h3>Windows &amp; Linux</h3>
-          <p>Builds for this version haven't been produced yet. Once they're available, Windows will warn via SmartScreen (<strong>More info → Run anyway</strong>) and Linux AppImages will need <code>chmod +x</code> and FUSE (<code>libfuse2</code> on Ubuntu 22.04 and newer), the same as earlier releases.</p>
+          <h3>Linux</h3>
+          <pre style="background: var(--bg-panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; overflow-x: auto; font-family: var(--mono); font-size: 13.5px; color: var(--text);">sudo apt install ./BridgeX-0.4.0-linux-amd64.deb</pre>
+          <p>That installs BridgeX and its dependencies in one step. Saving passwords needs a Secret Service provider (GNOME Keyring or KWallet).</p>
+
+          <h3>Windows</h3>
+          <p>A build for this version hasn't been produced yet. Once it's available, SmartScreen will warn about an unrecognised app: choose <strong>More info → Run anyway</strong>.</p>
         </div>
       </div>
     </section>
@@ -162,6 +167,15 @@
                   <div class="checksum-row">
                     <span class="checksum-hash">4ecaaf7ca87fdec8a36ff1078491183ff192355fcb4240d7cbe3d4ba6a04ccaf</span>
                     <button class="copy-btn" data-copy="4ecaaf7ca87fdec8a36ff1078491183ff192355fcb4240d7cbe3d4ba6a04ccaf">Copy</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div>BridgeX-0.4.0-linux-amd64.deb</div>
+                  <div class="checksum-row">
+                    <span class="checksum-hash">dc2dbb1dfbc5f8151505260233992bd2b79e621a47af45a3975bd0ced0b39401</span>
+                    <button class="copy-btn" data-copy="dc2dbb1dfbc5f8151505260233992bd2b79e621a47af45a3975bd0ced0b39401">Copy</button>
                   </div>
                 </td>
               </tr>
@@ -219,7 +233,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/download-config.js?v=2"></script>
+  <script src="assets/js/download-config.js?v=3"></script>
   <script src="assets/js/main.js?v=2"></script>
 </body>
 </html>
