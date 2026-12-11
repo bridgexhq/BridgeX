@@ -1,0 +1,21 @@
+# BridgeX
+
+> A desktop SSH and SFTP client for macOS and Linux (Windows in development) that combines a dual-pane file manager with a built-in terminal over the same connection - no second app, no second login. Free to download and use.
+
+BridgeX has no accounts, no telemetry, and no update pings. It is proprietary, source-available software: the source code is published so it can be read and audited, but it is not open source and may not be redistributed or resold.
+
+## Pages
+
+- [Home](https://brigdex.com/): Overview, what BridgeX does, and the download link.
+- [Features](https://brigdex.com/features.html): A full guided tour of every feature, with screenshots from the running app.
+- [Compare](https://brigdex.com/compare.html): An honest comparison with FileZilla, WinSCP, Termius and MobaXterm.
+- [Security & privacy](https://brigdex.com/security.html): How passwords, private keys and host-key verification are handled.
+- [Download](https://brigdex.com/download.html): Downloads for macOS and Linux, checksums, and install steps.
+
+## Key facts
+
+- Platforms: macOS 13 (Ventura) or later, and 64-bit Linux (.deb). Windows support is in development.
+- Price: Free to download and use.
+- Protocols: SSH and SFTP, over a single connection shared between the file browser and the terminal.
+- Account: none required. No telemetry, no update pings.
+- License: Proprietary, source-available software (not open source) - see https://github.com/Kipngetich33/FileBird/blob/main/LICENSE.
