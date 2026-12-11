@@ -53,6 +53,7 @@
       <nav class="main-nav">
         <a href="index.html">Home</a>
         <a href="features.html">Features</a>
+        <a href="compare.html">Compare</a>
         <a href="security.html" aria-current="page">Security</a>
         <a class="btn btn-primary" href="download.html">Download</a>
       </nav>
@@ -70,6 +71,10 @@
     <section>
       <div class="wrap">
         <div class="security-grid" style="max-width: 760px; margin: 0 auto;">
+          <div class="security-item">
+            <h3>Nothing to sync, because nothing leaves your machine</h3>
+            <p>Some SSH clients sync your hosts, keys and sessions to the cloud so you can pick up on another device. BridgeX doesn't - there's no account and no cloud vault, so there's nothing about your servers for anyone else to hold.</p>
+          </div>
           <div class="security-item">
             <h3>Passwords and passphrases live only in your system keychain</h3>
             <p>They never reach a settings file, a log, or the part of the app that draws the screen.</p>
@@ -109,6 +114,9 @@
           <li><code>~/.ssh/known_hosts</code> is not read - BridgeX keeps its own list of trusted servers, built up as you connect.</li>
           <li>Builds are ad-hoc signed, not notarised or certificate-signed, so macOS and Windows each warn once on first open. See <a href="download.html">Download</a> for what that looks like and why.</li>
         </ul>
+        <div class="center-link">
+          <a href="compare.html">See how this compares to FileZilla, WinSCP, Termius and MobaXterm →</a>
+        </div>
       </div>
     </section>
   </main>
@@ -154,6 +162,7 @@
       <nav class="footer-links">
         <a href="index.html">Home</a>
         <a href="features.html">Features</a>
+        <a href="compare.html">Compare</a>
         <a href="security.html">Security</a>
         <a href="download.html">Download</a>
       </nav>
