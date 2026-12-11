@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Download BridgeX 0.4.0 for macOS and Linux - It's Free</title>
-  <meta name="description" content="Download BridgeX 0.4.0 for macOS (Apple Silicon or Intel) or Linux (.deb), with install steps and SHA-256 checksums. A Windows build is on the way." />
+  <title>Download BridgeX 0.4.0 for macOS, Windows and Linux</title>
+  <meta name="description" content="Download BridgeX 0.4.0 for macOS (Apple Silicon or Intel), Windows or Linux (.deb), with install steps and SHA-256 checksums." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Download BridgeX 0.4.0 for macOS and Linux - It's Free" />
+  <meta property="og:title" content="Download BridgeX 0.4.0 for macOS, Windows and Linux" />
   <meta property="og:url" content="https://brigdex.com/download.html" />
-  <meta property="og:description" content="BridgeX for macOS and Linux - install steps and checksums. Windows is coming soon." />
+  <meta property="og:description" content="BridgeX for macOS, Windows and Linux - install steps and checksums." />
   <meta property="og:image" content="https://brigdex.com/assets/img/brand/og-icon.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="assets/img/brand/icon.svg" />
@@ -67,7 +67,7 @@
       <div class="wrap">
         <span class="version-pill">BridgeX 0.4.0</span>
         <h1>Download BridgeX</h1>
-        <p>macOS and Linux builds, with install steps and checksums below. Windows is on the way.</p>
+        <p>macOS, Windows and Linux builds, with install steps and checksums below.</p>
         <p class="download-total" data-download-count="total" hidden>- downloads so far</p>
       </div>
     </div>
@@ -101,8 +101,9 @@
           <div class="platform-card">
             <h3>Windows</h3>
             <p class="platform-req">Windows 10/11, 64-bit</p>
-            <p class="platform-size" style="margin-bottom: 16px;">A 0.4.0 build hasn't been produced yet.</p>
-            <a class="btn btn-primary btn-block" data-download="win-x64" href="#">Coming soon</a>
+            <p class="platform-file">BridgeX-0.4.0-win-x64-setup.exe</p>
+            <p class="platform-size">113 MB <span class="platform-downloads" data-download-count="win-x64" hidden>· - downloads</span></p>
+            <a class="btn btn-primary btn-block" data-download="win-x64" href="#">Download for Windows</a>
           </div>
           <div class="platform-card">
             <h3>Linux</h3>
@@ -114,8 +115,8 @@
         </div>
 
         <p class="text-center" style="color: var(--text-muted); font-size: 14px;">
-          The <strong>macOS build is the one in daily use</strong>. The Linux build is cross-built on a Mac -
-          please report anything that breaks. Windows is still on the way.
+          The <strong>macOS build is the one in daily use</strong>. The Windows and Linux builds are
+          cross-built on a Mac - please report anything that breaks.
         </p>
       </div>
     </section>
@@ -135,12 +136,16 @@
             <li>Go to <strong>System Settings → Privacy &amp; Security</strong>, scroll to <strong>Security</strong>, and click <strong>Open Anyway</strong> next to BridgeX. You only do this once.</li>
           </ol>
 
+          <h3>Windows</h3>
+          <ol>
+            <li>Run <code>BridgeX-0.4.0-win-x64-setup.exe</code>.</li>
+            <li>SmartScreen warns about an unrecognised app: choose <strong>More info → Run anyway</strong>.</li>
+          </ol>
+          <p>Passwords are stored in Windows Credential Manager.</p>
+
           <h3>Linux</h3>
           <pre style="background: var(--bg-panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; overflow-x: auto; font-family: var(--mono); font-size: 13.5px; color: var(--text);">sudo apt install ./BridgeX-0.4.0-linux-amd64.deb</pre>
           <p>That installs BridgeX and its dependencies in one step. Saving passwords needs a Secret Service provider (GNOME Keyring or KWallet).</p>
-
-          <h3>Windows</h3>
-          <p>A build for this version hasn't been produced yet. Once it's available, SmartScreen will warn about an unrecognised app: choose <strong>More info → Run anyway</strong>.</p>
         </div>
       </div>
     </section>
@@ -170,6 +175,15 @@
                   <div class="checksum-row">
                     <span class="checksum-hash">4ecaaf7ca87fdec8a36ff1078491183ff192355fcb4240d7cbe3d4ba6a04ccaf</span>
                     <button class="copy-btn" data-copy="4ecaaf7ca87fdec8a36ff1078491183ff192355fcb4240d7cbe3d4ba6a04ccaf">Copy</button>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div>BridgeX-0.4.0-win-x64-setup.exe</div>
+                  <div class="checksum-row">
+                    <span class="checksum-hash">57606cd7d7160d1813c463faad9939b58f2145b56e5eddadc48fdfa005d34977</span>
+                    <button class="copy-btn" data-copy="57606cd7d7160d1813c463faad9939b58f2145b56e5eddadc48fdfa005d34977">Copy</button>
                   </div>
                 </td>
               </tr>
@@ -237,7 +251,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/download-config.js?v=3"></script>
+  <script src="assets/js/download-config.js?v=4"></script>
   <script src="assets/js/main.js?v=2"></script>
 </body>
 </html>

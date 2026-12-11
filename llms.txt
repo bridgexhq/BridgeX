@@ -1,6 +1,6 @@
 # BridgeX
 
-> A desktop SSH and SFTP client for macOS and Linux (Windows in development) that combines a dual-pane file manager with a built-in terminal over the same connection - no second app, no second login. Free to download and use.
+> A desktop SSH and SFTP client for macOS, Windows and Linux that combines a dual-pane file manager with a built-in terminal over the same connection - no second app, no second login. Free to download and use.
 
 BridgeX has no accounts, no telemetry, and no update pings. It is proprietary, source-available software: the source code is published so it can be read and audited, but it is not open source and may not be redistributed or resold.
 
@@ -14,7 +14,7 @@ BridgeX has no accounts, no telemetry, and no update pings. It is proprietary, s
 
 ## Key facts
 
-- Platforms: macOS 13 (Ventura) or later, and 64-bit Linux (.deb). Windows support is in development.
+- Platforms: macOS 13 (Ventura) or later, Windows 10/11 (64-bit), and 64-bit Linux (.deb).
 - Price: Free to download and use.
 - Protocols: SSH and SFTP, over a single connection shared between the file browser and the terminal.
 - Account: none required. No telemetry, no update pings.

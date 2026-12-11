@@ -1,6 +1,6 @@
 // Download links for the current release.
 //
-// The v0.4.0 GitHub Release (bridgexhq/BridgeX, macOS + Linux) is live.
+// The v0.4.0 GitHub Release (bridgexhq/BridgeX, macOS + Windows + Linux) is live.
 const RELEASE_PUBLISHED = true;
 
 const RELEASE_VERSION = "0.4.0";
@@ -9,12 +9,12 @@ const RELEASE_VERSION = "0.4.0";
 const RELEASE_REPO = "bridgexhq/BridgeX";
 const RELEASE_BASE_URL = `https://github.com/${RELEASE_REPO}/releases/download/v${RELEASE_VERSION}`;
 
-// A Windows build for this version doesn't exist yet, so it's deliberately
-// left out here - any [data-download] key not listed below renders as
-// "Coming soon" rather than a dead link, regardless of RELEASE_PUBLISHED.
+// Any [data-download] key not listed here renders as "Coming soon" rather
+// than a dead link, regardless of RELEASE_PUBLISHED.
 const RELEASE_FILES = {
   "mac-arm64": "BridgeX-0.4.0-mac-arm64.dmg",
   "mac-x64": "BridgeX-0.4.0-mac-x64.dmg",
+  "win-x64": "BridgeX-0.4.0-win-x64-setup.exe",
   "linux-amd64": "BridgeX-0.4.0-linux-amd64.deb",
 };
 
